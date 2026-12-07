@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samuel Rangel · Apps</title>
+<meta name="description" content="Juegos y apps para iPhone y iPad de Samuel Rangel.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --fondo: #faf7fc; --papel: #ffffff; --texto: #1e1a24;
+    --suave: #5c5470; --acento: #8b3fd4; --borde: #e7e0ee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fondo: #16121c; --papel: #1f1a28; --texto: #f2eef7;
+      --suave: #b7aec6; --acento: #c08cff; --borde: #2f2740;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 3rem 1rem 4rem;
+    background: var(--fondo); color: var(--texto);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 36rem; margin: 0 auto; }
+  h1 { font-size: 1.8rem; margin: 0 0 .3rem; }
+  p.sub { color: var(--suave); margin: 0 0 2rem; }
+  a.app {
+    display: block; padding: 1.1rem 1.2rem; margin-bottom: .8rem;
+    background: var(--papel); border: 1px solid var(--borde); border-radius: 14px;
+    color: inherit; text-decoration: none;
+  }
+  a.app strong { display: block; font-size: 1.1rem; color: var(--acento); }
+  a.app span { color: var(--suave); font-size: .95rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Samuel Rangel</h1>
+  <p class="sub">Juegos y apps para iPhone y iPad · Games and apps for iPhone and iPad</p>
+
+  <a class="app" href="https://apps.apple.com/app/id6837403999">
+    <strong>Fuga: Puzzle de Flechas</strong>
+    <span>Saca las flechas sin chocar · Clear the board, don't crash</span>
+  </a>
+</main>
+</body>
+</html>
